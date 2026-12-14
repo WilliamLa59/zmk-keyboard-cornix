@@ -259,10 +259,10 @@
 
         Gaming {
             bindings = <
-&trans  &kp ESCAPE  &kp N1  &kp N2  &kp N3     &kp N4                     &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &sl 6       &kp Q   &kp W   &kp E      &kp R                      &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &kp LSHFT   &kp A   &kp S   &kp D      &kp F      &trans  &trans  &trans  &trans  &trans  &trans  &trans  &to 0
-&trans  &trans      &kp Z   &sl 5   &kp LCTRL  &kp SPACE                  &trans  &trans  &trans  &trans  &trans  &trans
+&none    &kp ESCAPE  &kp N1  &kp N2  &kp N3     &kp N4                     &trans  &trans  &trans  &trans  &trans  &trans
+&none    &sl 6       &kp Q   &kp W   &kp E      &kp R                      &trans  &trans  &trans  &trans  &trans  &trans
+&kp TAB  &kp LSHFT   &kp A   &kp S   &kp D      &kp F      &trans  &trans  &trans  &trans  &trans  &trans  &trans  &to 0
+&trans   &trans      &kp Z   &sl 5   &kp LCTRL  &kp SPACE                  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
